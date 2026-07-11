@@ -7,6 +7,7 @@ require (
 	cattlecloud.net/go/babycli v0.2.0
 	cattlecloud.net/go/scope v1.3.0
 	cattlecloud.net/go/ulog v1.1.3
+	cattlecloud.net/go/webtools v0.6.3
 	github.com/hashicorp/go-set/v3 v3.0.1
 	github.com/shoenig/test v1.13.2
 )
